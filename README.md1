@@ -1,0 +1,66 @@
+[README1.md](https://github.com/user-attachments/files/30813019/README1.md)
+# QC & Investigation Framework
+
+A comprehensive quality control and chain-of-custody system designed for reverse logistics operations. This framework standardizes inspection procedures, CCTV evidence evaluation, and cross-departmental dispute resolution.
+
+## Background
+
+In high-volume reverse logistics hubs, returned shipments often arrive with content discrepancies, damage claims, or allegations of mishandling. Without structured protocols, facilities face:
+- Unfounded financial liabilities
+- Delayed dispute resolution
+- Operational blind spots in CCTV coverage
+- Communication gaps between teams
+
+This framework addresses all four problems.
+
+## Components
+
+### 1. QC Inspection Protocol
+Structured step-by-step procedures for intake inspection:
+- Visual exterior check
+- Content verification against manifest
+- Photo documentation standards
+- Tamper evidence logging
+
+### 2. CCTV Evidence Standards
+Guidelines for evaluating video evidence:
+- Timestamp verification procedures
+- Chain-of-custody documentation
+- Coverage gap identification
+- Incident correlation with handling logs
+
+### 3. Stakeholder Communication Matrix
+Defined escalation paths:
+| Role | Responsibility | Escalation Trigger | Response SLA |
+|------|---------------|-------------------|--------------|
+| Hub Operations | Initial intake & logging | Content discrepancy | 2 hours |
+| Investigation Team | Evidence review & analysis | Liability claim filed | 24 hours |
+| Management | Final decision & vendor communication | Dispute > 5,000 EGP | 48 hours |
+
+### 4. Warehouse Layout Optimization
+2D camera coverage audits to eliminate blind spots in:
+- Sorting areas
+- Loading docks
+- Transfer zones
+- High-value item storage
+
+## Documentation
+
+All framework documents are sanitized templates (no proprietary company data) and ready for adaptation to new facilities.
+
+## Tech Integration
+
+While primarily a process framework, this system integrates with:
+- **Python scripts** for automated report generation
+- **Excel trackers** for incident logging
+- **Dashboard tools** for KPI visualization
+
+## License
+
+MIT License
+
+---
+
+**Designed by:** Mohammed Mamdouh  
+**Contact:** mohammedmamdouh0@outlook.com  
+**LinkedIn:** https://www.linkedin.com/in/mohammed0mammdouh/
